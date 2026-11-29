@@ -37,8 +37,8 @@
             <thead class="table-dark">
                 <tr>
                     <th scope="col">Title</th>
-                    <th scope="col">Priority</th>
-                    <th scope="col">Due Date</th>
+                    <th scope="col" class="text-nowrap">Priority</th>
+                    <th scope="col" class="text-nowrap">Due Date</th>
                     <th scope="col">Status</th>
                     <th scope="col" class="text-end">Actions</th>
                 </tr>
@@ -59,7 +59,7 @@
                             </div>
                         </div>
                     </td>
-                    <td>
+                    <td class="text-nowrap">
                         {% if task.priority == 'High' %}
                         <span class="badge bg-danger">High</span>
                         {% elif task.priority == 'Medium' %}
@@ -68,7 +68,7 @@
                         <span class="badge bg-secondary">Low</span>
                         {% endif %}
                     </td>
-                    <td>
+                    <td class="text-nowrap">
                         {% if task.due_date %}
                         {{ task.due_date }}
                         {% else %}
@@ -82,9 +82,11 @@
                         <span class="badge bg-secondary">Pending</span>
                         {% endif %}
                     </td>
-                    <td class="text-end">
-                        <a href="{% url 'task_update' task.id %}" class="btn btn-primary btn-sm">Edit</a>
-                        <a href="{% url 'task_delete' task.id %}" class="btn btn-danger btn-sm">Delete</a>
+                    <td>
+                        <div class="d-flex justify-content-end gap-1">
+                            <a href="{% url 'task_update' task.id %}" class="btn btn-primary btn-sm">Edit</a>
+                            <a href="{% url 'task_delete' task.id %}" class="btn btn-danger btn-sm">Delete</a>
+                        </div>
                     </td>
                 </tr>
                 {% empty %}
