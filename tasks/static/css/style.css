@@ -1,0 +1,43 @@
+/* Custom student stylesheet for Task Manager */
+
+body {
+    background-color: #f4f7f5;
+    color: #333333;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Brand color touches */
+.btn-success {
+    background-color: #22c55e;
+    border-color: #22c55e;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background-color: #16a34a;
+    border-color: #16a34a;
+}
+
+/* Card and table rounded corners */
+.card {
+    border-radius: 0.5rem;
+    border: 1px solid #e2e8f0;
+}
+
+.table-responsive {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+/* Small thumbnail styling */
+.task-thumbnail {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border: 1px solid #dee2e6;
+}
+
+/* Footer spacing */
+footer {
+    font-size: 0.875rem;
+}
