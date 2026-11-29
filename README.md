@@ -1,4 +1,4 @@
-# Task Manager (Week 2 Deliverable)
+# django-week2-task-manager
 
 A clean, responsive task manager web application built with Django and Bootstrap 5. This project was developed as the Week 2 deliverable for the Jamwah Studios Django Remote Internship.
 
