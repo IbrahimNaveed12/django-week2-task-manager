@@ -115,6 +115,8 @@ python manage.py runserver
 
 Open your browser and navigate to `http://127.0.0.1:8000/`.
 
+> Deployment: this project runs locally with SQLite. A live deployment needs a production database, static file handling and settings changes, which are covered in Week 4.
+
 > **Note on Security:** In `taskmanager/settings.py`, `DEBUG` is set to `True` and a default `SECRET_KEY` is provided for local development. For production deployment (Week 4), the `SECRET_KEY` must be moved to an environment variable and `DEBUG` set to `False`.
 
 ---
