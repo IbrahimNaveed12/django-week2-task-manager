@@ -152,6 +152,8 @@ Open your browser and navigate to `http://127.0.0.1:8000/`.
 - **Edit Task Form**: `screenshots/edit.png`
 - **Delete Confirmation**: `screenshots/delete.png`
 - **Admin Panel**: `screenshots/admin.png`
+- **Validation Error**: `screenshots/validation.png`
+- **Mobile Task List**: `screenshots/mobile.png`
 
 ---
 
