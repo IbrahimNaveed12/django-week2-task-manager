@@ -18,7 +18,7 @@ A clean, responsive task manager web application built with Django and Bootstrap
 ## Tech Stack
 
 - **Requires Python 3.12+**
-- **Django**: 5.x (tested with 5.1.4; compatible with 5.2+)
+- **Django**: 5.2.19
 - **Database**: SQLite (default local development)
 - **Image Processing**: Pillow
 - **Frontend**: Bootstrap 5.3 (via jsDelivr CDN) and custom CSS
