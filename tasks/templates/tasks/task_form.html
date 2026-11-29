@@ -69,6 +69,12 @@
 
                     <div class="mb-3">
                         <label for="{{ form.image.id_for_label }}" class="form-label fw-semibold">Task Image</label>
+                        {% if task and task.image %}
+                        <div class="mb-2">
+                            <img src="{{ task.image.url }}" alt="{{ task.title }}" class="task-thumbnail rounded">
+                            <span class="text-muted small ms-2">Current image</span>
+                        </div>
+                        {% endif %}
                         {{ form.image }}
                         {% if form.image.errors %}
                         <div class="text-danger small mt-1">
