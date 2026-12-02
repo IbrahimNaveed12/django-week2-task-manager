@@ -12,8 +12,9 @@ __pycache__/
 db.sqlite3
 db.sqlite3-journal
 
-# Media files
+# Media and collected static files
 media/
+staticfiles/
 
 # IDE and Editor files
 .vscode/
